@@ -1,20 +1,21 @@
 # Aroosa Kanwal – Personal Portfolio
 
-A responsive personal portfolio website that shows who I am, my skills, education and experience, and links to all my projects. New assignments are added as project cards when they are finished.
+A responsive personal portfolio website for my work as a **social media content creator and web developer**. It shows my social media skills and services, my development projects, my education and experience. New assignments are added as project cards when they are finished.
 
-**Live site:** https://aroosakhub.github.io/portfolio/
+**Live site:** https://aroosa-kanwal.vercel.app
 
 ## Sections
 - **Home** – name, photo, headline, and buttons to my CV, GitHub and LinkedIn
-- **About** – short bio, skills, education and internship experience
-- **Projects** – a card for each project (image, description, tech used, live and code links)
+- **About** – short bio, social media and development skills, education and experience
+- **Social Media** – what I offer: post design, content creation, content planning and social media marketing
+- **Development Projects** – a card for each project (image, description, tech used, live and code links)
 - **Contact** – email link
 
 ## Tech Used
 - HTML5
 - CSS3 (Flexbox, Grid, media queries)
 - Vanilla JavaScript (mobile menu, scroll effects)
-- Hosted on GitHub Pages
+- Hosted on Vercel
 
 ## Features
 - Fully responsive (phone, tablet, desktop)
