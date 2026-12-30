@@ -36,7 +36,7 @@ const navObserver = new IntersectionObserver(
 sections.forEach((s) => navObserver.observe(s));
 
 // ===== Fade-in on scroll =====
-const revealItems = document.querySelectorAll(".card, .about-bio, .service-card, .project-card, .email-card");
+const revealItems = document.querySelectorAll(".card, .about-bio, .project-card, .email-card");
 revealItems.forEach((el) => el.classList.add("reveal"));
 
 const revealObserver = new IntersectionObserver(

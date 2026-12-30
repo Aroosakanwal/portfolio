@@ -104,24 +104,6 @@ ul { list-style: none; }
 }
 .tags.small li { font-size: .75rem; padding: .2rem .6rem; }
 
-.tags-social li { background: rgba(34,193,195,.15); color: #8ee6e7; }
-.mt-sm { margin-top: 1rem; }
-
-/* ========== SOCIAL MEDIA ========== */
-.services-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.5rem; }
-.service-card {
-  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
-  padding: 1.6rem; display: flex; flex-direction: column; gap: .8rem;
-  transition: transform .25s, border-color .25s;
-}
-.service-card:hover { transform: translateY(-5px); border-color: var(--accent); }
-.service-icon {
-  width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center;
-  background: linear-gradient(135deg, rgba(109,93,252,.25), rgba(34,193,195,.25)); color: var(--accent);
-}
-.service-card h3 { font-size: 1.1rem; }
-.service-card p { color: var(--muted); font-size: .95rem; }
-
 /* ========== PROJECTS ========== */
 .projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.5rem; }
 .project-card {
